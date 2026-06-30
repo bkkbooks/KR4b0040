@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4b0040/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 卷一從武帝平閩中從武帝平閩中鞠旅揚城大搜徐方旆旌首路元戎啓行弭楫洪河總轡崇岡類聚五十九詩紀五十三從征息徒西楚佇楫舊鄉止猶嶽立動則雲翔烈烈群師星言啓行泛舟掩河秣馬登芒類聚五十九詩紀五十三奉迎大駕道路賦詩夙櫂發皇邑有人祖我舟餞離不以幣贈言重琳球知止道攸貴懷祿義所尤四牡倦長路君轡可以收張邴結晨軌疏董頓夕輈東隅誠已謝西景逝不留性命安可圖懷此作前修敷衽銘篤誨引帶佩嘉謀迷寵非豫志厚德良未酬撫躬愧疲朽三省慚爵浮重明照蓬艾萬品同率由忠誥豈假知式微發直謳宋書本傳詩紀五十三冬至星昴殷仲冬短晷窮南陸柔荔迎時萋芳藝應節馥闕初學記四古今歲時雜詠三十九詩紀五十三
+  hash: sha256:054d77d046e159f5b230be9d84be6a998955f824fcc74ccb2ab08447df1cb307
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4b0040_CHANT_001-1a.1-h}
+metadata:
+  title: 傅光祿集三卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0040.xml
+hash: sha256:9d8c8f4789946af057a5c0c708597efcb23c0d12babbd2b5f3dcb4f175853b13
